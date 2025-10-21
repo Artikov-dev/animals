@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayvonlar — Brutal Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hayvonlar</h1>
+        
+        </header>
+
+        <div class="controls">
+            <div class="form-group">
+                <label for="animalName">Animal Name</label>
+                <input type="text" id="animalName" placeholder="Enter animal name...">
+            </div>
+            <div class="form-group">
+                <label for="animalImage">Image URL</label>
+                <input type="text" id="animalImage" placeholder="Enter image URL...">
+            </div>
+            <div class="form-group">
+                <label for="animalDescription">Description</label>
+                <textarea id="animalDescription" placeholder="Enter description..."></textarea>
+            </div>
+            <div class="button-group" style="align-self: flex-end;">
+                <button class="btn-primary" id="addBtn">Add Animal</button>
+            </div>
+        </div>
+
+        <div class="toggle-section">
+            <button class="btn-secondary" id="toggleBtn">Hide List</button>
+        </div>
+
+        <div id="animalsList" class="animals-list"></div>
+        <div id="emptyState" class="empty-state hidden">
+            <div class="empty-state-icon">🐾</div>
+            <p class="empty-state-text">No animals yet. Add one to get started!</p>
+        </div>
+    </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
